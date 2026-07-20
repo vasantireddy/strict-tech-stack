@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{pageTitle}}</title>
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  {{> header }}
+
+  <main class="doc-container">
+
+    {{> section-list heading=objective.heading intro=objective.intro items=objective.items }}
+
+    {{> section-list heading=scope.heading intro=scope.intro items=scope.items }}
+
+    {{> section-list heading=techStack.heading items=techStack.items }}
+
+    <section class="doc-section">
+      <h2>{{deliverables.heading}}</h2>
+      {{#each deliverables.groups}}
+      <div class="doc-subgroup">
+        <h3>{{this.name}}</h3>
+        <ul class="doc-list">
+          {{#each this.items}}
+          <li>{{{this}}}</li>
+          {{/each}}
+        </ul>
+      </div>
+      {{/each}}
+    </section>
+
+    {{> section-list heading=reflection.heading intro=reflection.intro items=reflection.items note=reflection.note }}
+
+    {{> section-list heading=expectedOutcome.heading intro=expectedOutcome.intro items=expectedOutcome.items }}
+
+    {{> section-list heading=guidelines.heading items=guidelines.items }}
+
+    {{> section-list heading=submissionFormat.heading items=submissionFormat.items }}
+
+  </main>
+
+  {{> footer }}
+
+</body>
+</html>

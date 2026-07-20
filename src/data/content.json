@@ -1,0 +1,131 @@
+{
+  "pageTitle": "Internship Task 1 – Bootstrap 5 UI Exploration & Page Design",
+  "title": "🚀 Internship Task – Bootstrap 5 UI Exploration & Page Design",
+
+  "objective": {
+    "heading": "🎯 Objective",
+    "intro": "The goal of this task is to:",
+    "items": [
+      "Explore Bootstrap 5’s official documentation and Bootstrap Examples.",
+      "Understand their structure &amp; usage.",
+      "Design clean, modern, and responsive HTML pages by remixing those components.",
+      "Focus on visual appeal, component synergy, and layout composition — not just copy-pasting."
+    ]
+  },
+
+  "scope": {
+    "heading": "📌 Scope of Work",
+    "intro": "Interns are expected to:",
+    "items": [
+      "Review the official Bootstrap 5 Examples section → <a href=\"https://getbootstrap.com/docs/5.3/examples/\" target=\"_blank\" rel=\"noopener\">Examples Link</a>",
+      "Extract high-quality UI patterns, such as: Navbars, Cards, Carousel / Hero sections, Forms, Modals",
+      "Combine selected components into original, visually appealing pages",
+      "Ensure all pages are responsive and polished",
+      "Submit both the source code and a live working URL (GitHub Pages / Netlify)"
+    ]
+  },
+
+  "techStack": {
+    "heading": "🛠️ Technologies to Be Used",
+    "items": [
+      "HTML5",
+      "CSS3",
+      "Bootstrap 5 (latest) → <a href=\"https://getbootstrap.com/\" target=\"_blank\" rel=\"noopener\">Bootstrap Website</a>",
+      "Git &amp; GitHub (for version control and hosting)"
+    ]
+  },
+
+  "deliverables": {
+    "heading": "📂 Task Breakdown / Deliverables",
+    "groups": [
+      {
+        "name": "Setup",
+        "items": [
+          "Use Bootstrap 5 via CDN",
+          "Create a file structure: index.html, about.html, contact.html"
+        ]
+      },
+      {
+        "name": "Component Collection",
+        "items": [
+          "Explore Bootstrap Example Pages",
+          "Identify attractive &amp; reusable UI components",
+          "Collect: navbars, cards, sidebars, hero layouts, etc."
+        ]
+      },
+      {
+        "name": "Page Design &amp; Composition",
+        "items": [
+          "Build at least 3 full pages:",
+          "&nbsp;&nbsp;• Home Page → Navbar, Hero, Feature section, Footer",
+          "&nbsp;&nbsp;• ℹ️ About/Services Page",
+          "&nbsp;&nbsp;• Contact Page → with a working form"
+        ]
+      },
+      {
+        "name": "Styling &amp; Final Touches",
+        "items": [
+          "Maintain consistent spacing, colors, and layout",
+          "Ensure responsiveness (desktop, tablet, mobile)",
+          "Use Bootstrap utility classes smartly"
+        ]
+      },
+      {
+        "name": "Hosting &amp; Submission",
+        "items": [
+          "Push project to GitHub",
+          "Deploy via <a href=\"https://pages.github.com/\" target=\"_blank\" rel=\"noopener\">GitHub Pages Guide</a> or <a href=\"https://docs.netlify.com/site-deploys/create-deploys/\" target=\"_blank\" rel=\"noopener\">Netlify Deploy Guide</a>",
+          "Submit both: GitHub Repo URL &amp; Live Deployed Link"
+        ]
+      }
+    ]
+  },
+
+  "reflection": {
+    "heading": "✍️ Project Reflection (Mandatory)",
+    "intro": "Along with the project submission, interns must provide a short written report that explains:",
+    "items": [
+      "How they achieved the project step by step",
+      "Whether they used AI tools (like ChatGPT), Bootstrap docs, or copied snippets",
+      "What challenges they faced and how they solved them",
+      "A clear story of their learning journey and completion process",
+      "The total time taken for completion (in hours/days), specified neatly"
+    ],
+    "note": "Transparency is important. It’s okay to use external help or tools, but interns must clearly state it."
+  },
+
+  "expectedOutcome": {
+    "heading": "🎯 Expected Outcome",
+    "intro": "By completing this task, the intern will:",
+    "items": [
+      "Gain hands-on practice with Bootstrap 5",
+      "Learn how to remix components creatively",
+      "Improve UI/UX sense &amp; page composition skills",
+      "Deliver clean, responsive, attractive web pages",
+      "Learn the importance of documenting their process honestly"
+    ]
+  },
+
+  "guidelines": {
+    "heading": "📖 Guidelines",
+    "items": [
+      "Use only Bootstrap 5 as the main framework",
+      "Interns may improvise and add custom HTML/CSS content if Bootstrap does not provide a specific component — they are free to imagine and build those themselves",
+      "Do not copy-paste full example pages → extract &amp; remix",
+      "Focus on clarity, polish, and modern design",
+      "Keep code clean &amp; well-indented",
+      "Ask for feedback whenever stuck"
+    ]
+  },
+
+  "submissionFormat": {
+    "heading": "📤 Submission Format",
+    "items": [
+      "GitHub Repository → github.com/yourusername/project-name",
+      "Live Preview → yourusername.github.io/project-name or yourproject.netlify.app",
+      "Project Reflection Report → Markdown (README.md) or PDF, included in the repo"
+    ]
+  },
+
+  "footerNote": "Recreated from the original Internship Task 1 document using Handlebars + Gulp — Task 2 (Strict Tech Stack Implementation)."
+}

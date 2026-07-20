@@ -1,0 +1,10 @@
+<section class="doc-section">
+  <h2>{{heading}}</h2>
+  {{#if intro}}<p class="doc-intro">{{intro}}</p>{{/if}}
+  <ul class="doc-list">
+    {{#each items}}
+    <li>{{{this}}}</li>
+    {{/each}}
+  </ul>
+  {{#if note}}<p class="doc-note">💡 {{note}}</p>{{/if}}
+</section>
